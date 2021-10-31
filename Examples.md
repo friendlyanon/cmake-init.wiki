@@ -33,3 +33,10 @@ This example shows how to create multiple packages via CPack from a single
 project:
 
 * https://github.com/friendlyanon/cmake-init-multiple-packages
+
+This example shows how to create a library that has a dependency that does not
+support clients who use CMake:
+
+* https://github.com/friendlyanon/cmake-init-use-pkg-config  
+  Although this example focuses on a dependency that provide a `.pc` file, that
+  is only a minor detail and things would be largely the same regardless.
