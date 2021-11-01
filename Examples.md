@@ -38,5 +38,5 @@ This example shows how to create a library that has a dependency that does not
 support clients who use CMake:
 
 * https://github.com/friendlyanon/cmake-init-use-pkg-config  
-  Although this example focuses on a dependency that provide a `.pc` file, that
+  Although this example focuses on a dependency that provides a `.pc` file, that
   is only a minor detail and things would be largely the same regardless.
