@@ -40,3 +40,7 @@ support clients who use CMake:
 * https://github.com/friendlyanon/cmake-init-use-pkg-config  
   Although this example focuses on a dependency that provides a `.pc` file, that
   is only a minor detail and things would be largely the same regardless.
+
+This example shows how to use LLVM Clang on Windows with Ninja:
+
+* https://github.com/friendlyanon/cmake-init-clang-on-windows
