@@ -5,7 +5,7 @@ itself, or examples of other functionality implemented for CMake projects.
 
 ## cmake-init outputs
 
-These repositories are outputs of cmake-init as of version 0.22.0:
+These repositories are outputs of cmake-init as of version 0.23.1:
 
 * https://github.com/friendlyanon/cmake-init-executable
 * https://github.com/friendlyanon/cmake-init-header-only
