@@ -48,3 +48,8 @@ This example shows how to use LLVM Clang on Windows with Ninja:
 This example shows how to propagate transitive dependencies:
 
 * https://github.com/friendlyanon/cmake-init-transitive
+
+This example shows how to do code generation using a tool that is checked into
+version control as a separate project:
+
+* https://github.com/friendlyanon/cmake-init-codegen
