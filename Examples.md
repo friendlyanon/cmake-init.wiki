@@ -53,3 +53,7 @@ This example shows how to do code generation using a tool that is checked into
 version control as a separate project:
 
 * https://github.com/friendlyanon/cmake-init-codegen
+
+This project shows how to use CTest scripts to run your CI:
+
+* https://github.com/friendlyanon/check-type-align
