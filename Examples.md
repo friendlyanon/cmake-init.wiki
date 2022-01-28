@@ -57,3 +57,7 @@ version control as a separate project:
 This project shows how to use CTest scripts to run your CI:
 
 * https://github.com/friendlyanon/check-type-align
+
+This example shows how to use the above CMake module to create opaque structs:
+
+* https://github.com/friendlyanon/generate-opaque-structs
