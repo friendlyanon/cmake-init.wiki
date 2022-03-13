@@ -3,6 +3,10 @@
 This page contains repositories that are either example outputs of cmake-init
 itself, or examples of other functionality implemented for CMake projects.
 
+If you have ideas for examples, please do let me know in the
+[Discussions](https://github.com/friendlyanon/cmake-init/discussions) forum of
+this project.
+
 ## cmake-init outputs
 
 These repositories are outputs of cmake-init as of version 0.27.1:
@@ -61,3 +65,12 @@ This project shows how to use CTest scripts to run your CI:
 This example shows how to use the above CMake module to create opaque structs:
 
 * https://github.com/friendlyanon/generate-opaque-structs
+
+This examples shows how to vendor dependencies transparently using
+`FetchContent` and find modules, without compromising idiomatic `find_package`
+usage:
+
+* https://github.com/friendlyanon/cmake-init-fetchcontent  
+  This could be useful in situations where the developer does not wish to
+  create a vcpkg overlay port to consume a dependency, because there is quick
+  iteration in both the dependency and the dependee.
