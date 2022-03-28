@@ -74,3 +74,7 @@ usage:
   This could be useful in situations where the developer does not wish to
   create a vcpkg overlay port to consume a dependency, because there is quick
   iteration in both the dependency and the dependee.
+
+This is a relatively uninteresting SFML 2.5 "Hello world" example:
+
+* https://github.com/friendlyanon/cmake-init-sfml-example
