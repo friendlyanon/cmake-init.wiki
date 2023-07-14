@@ -9,7 +9,7 @@ this project.
 
 ## cmake-init outputs
 
-These repositories are outputs of cmake-init as of version 0.36.1:
+These repositories are outputs of cmake-init as of version 0.37.1:
 
 * https://github.com/friendlyanon/cmake-init-executable
 * https://github.com/friendlyanon/cmake-init-header-only
@@ -78,3 +78,8 @@ usage:
 This is a relatively uninteresting SFML 2.5 "Hello world" example:
 
 * https://github.com/friendlyanon/cmake-init-sfml-example
+
+This example shows off using an in-source build tool, cross compiling and code
+generation:
+
+* https://github.com/friendlyanon/cmake-init-build-tool
