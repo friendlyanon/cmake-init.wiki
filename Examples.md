@@ -9,7 +9,7 @@ this project.
 
 ## cmake-init outputs
 
-These repositories are outputs of cmake-init as of version 0.37.1:
+These repositories are outputs of cmake-init as of version 0.37.2:
 
 * https://github.com/friendlyanon/cmake-init-executable
 * https://github.com/friendlyanon/cmake-init-header-only
